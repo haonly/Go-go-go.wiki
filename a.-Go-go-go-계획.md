@@ -48,3 +48,6 @@ Welcome to the Go-go-go wiki!
 
 - 터커's 웹 강의
     [https://www.youtube.com/watch?v=4Oml8mbBXgo&list=PLy-g2fnSzUTDALoERcKDniql16SAaQYHF&ab_channel=TuckerProgramming](https://www.youtube.com/watch?v=4Oml8mbBXgo&list=PLy-g2fnSzUTDALoERcKDniql16SAaQYHF&ab_channel=TuckerProgramming)
+
+- 참고
+[https://github.com/it-infra-group-study/golang-study/wiki](https://github.com/it-infra-group-study/golang-study/wiki)
